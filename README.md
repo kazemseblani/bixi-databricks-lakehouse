@@ -27,7 +27,7 @@ Rules applied in silver: missing start or end timestamp, non-positive duration, 
 
 ## Results
 
-[Fill in: number of trips loaded, share quarantined, seasonal pattern. Add the dashboard screenshot.]
+
 
 ![Dashboard](docs/images/dashboard.png)
 ![Job run](docs/images/job_run.png)

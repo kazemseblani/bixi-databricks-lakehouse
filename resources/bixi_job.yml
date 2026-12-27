@@ -1,0 +1,20 @@
+resources:
+  jobs:
+    bixi_lakehouse_refresh:
+      name: bixi_lakehouse_refresh
+      tasks:
+        - task_key: bronze_ingest
+          notebook_task:
+            notebook_path: ../notebooks/01_bronze_ingest.py
+        - task_key: silver_trips
+          depends_on:
+            - task_key: bronze_ingest
+          notebook_task:
+            notebook_path: ../notebooks/02_silver_trips.py
+        - task_key: gold_star_schema
+          depends_on:
+            - task_key: silver_trips
+          notebook_task:
+            notebook_path: ../notebooks/03_gold_star_schema.py
+      queue:
+        enabled: true
