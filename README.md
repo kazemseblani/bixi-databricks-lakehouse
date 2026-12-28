@@ -46,8 +46,9 @@ Rules applied in silver: missing start or end timestamp, non-positive duration, 
 
 - Run manually on Databricks Free Edition. [Scheduling was not used.]
 - Silver and gold currently cover the 2022+ file format. The older format (2021 and before) is loaded to bronze only; harmonizing it into silver is planned.
-- Tests and CI are planned.
+- Unit tests for the silver logic (pytest with local PySpark), run in GitHub Actions. Notebooks are not tested in CI.
 - Not deployed with Asset Bundles.
+
 
 ## Data source and attribution
 
