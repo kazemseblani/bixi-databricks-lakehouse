@@ -33,7 +33,7 @@ Rules applied in silver: missing start or end timestamp, non-positive duration, 
 ### Bixi Dashboard
 ![Dashboard](docs/images/dashboard.png)
 
-### bixi lakehouse Job
+### lakehouse Job
 ![Job run](docs/images/job_run.png)
 
 ## Run it yourself
