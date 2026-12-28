@@ -1,5 +1,7 @@
 # BIXI Montréal lakehouse on Databricks
 
+![CI](https://github.com/kazemseblani/bixi-databricks-lakehouse/actions/workflows/ci.yml/badge.svg)
+
 A medallion-architecture pipeline (bronze, silver, gold) built on Databricks Free Edition with Delta tables and Unity Catalog, using BIXI Montréal's open trip data.
 
 ## Architecture
@@ -28,8 +30,10 @@ Rules applied in silver: missing start or end timestamp, non-positive duration, 
 ## Results
 
 
-
+### Bixi Dashboard
 ![Dashboard](docs/images/dashboard.png)
+
+### bixi lakehouse Job
 ![Job run](docs/images/job_run.png)
 
 ## Run it yourself
